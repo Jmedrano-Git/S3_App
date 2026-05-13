@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería S3 - Lab Nube</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>📸 Mi Galería en S3</h1>
+    <p class="subtitle">Subida segura mediante presigned URLs</p>
+  </header>
+
+  <main>
+    <section class="upload-box">
+      <h2>Subir nueva imagen</h2>
+      <input type="file" id="file" accept="image/jpeg,image/png,image/webp">
+      <button id="uploadBtn">Subir</button>
+      <div id="status"></div>
+      <p class="hint">JPG, PNG o WEBP · máximo 5 MB</p>
+    </section>
+
+    <section>
+      <h2>Galería</h2>
+      <div id="gallery">Cargando...</div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
